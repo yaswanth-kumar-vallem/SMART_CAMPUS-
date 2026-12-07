@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Smart Campus Dashboard for campus events, clubs, announcements and services.">
+  <title>Smart Campus Dashboard | KLU</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="KLU Smart Campus home">
+      <span class="brand-mark" aria-hidden="true">K</span>
+      <span class="brand-copy"><strong>KLU</strong><small>SMART CAMPUS</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#events">Events</a>
+      <a class="nav-link" href="#clubs">Clubs</a>
+      <a class="nav-link" href="#services">Services</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button"
+            aria-label="Switch to dark mode" aria-pressed="false">
+      <span class="theme-icon" aria-hidden="true">☾</span>
+      <span class="theme-label">Dark mode</span>
+    </button>
+  </header>
+  <main id="main-content">
+    <section class="welcome-section" id="home" aria-labelledby="welcome-title">
+      <div>
+        <p class="eyebrow">YOUR CAMPUS, CONNECTED</p>
+        <h1 id="welcome-title">Smart Campus Dashboard</h1>
+        <p class="welcome-text">Stay informed, get involved and make the most of campus life.</p>
+      </div>
+      <div class="date-chip" aria-label="Campus dashboard"><span aria-hidden="true">✦</span> Campus updates at a glance</div>
+    </section>
+    <section class="dashboard-section" aria-labelledby="overview-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">CAMPUS OVERVIEW</p><h2 id="overview-title">Explore your campus</h2></div>
+        <p class="section-note">Four useful places to start</p>
+      </div>
+      <div class="dashboard-grid">
+        <article class="dashboard-card featured-card" id="events">
+          <div class="card-topline"><span class="card-icon event-icon" aria-hidden="true">📅</span><span class="status-pill">Coming up</span></div>
+          <h3>Campus Events</h3>
+          <p>Discover workshops, guest lectures, competitions and campus celebrations.</p>
+          <div class="card-meta"><strong>12</strong><span>events this month</span></div>
+          <a class="card-link" href="#events">Explore events <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="dashboard-card" id="clubs">
+          <div class="card-topline"><span class="card-icon club-icon" aria-hidden="true">🤝</span><span class="status-pill">Get involved</span></div>
+          <h3>Student Clubs</h3>
+          <p>Find communities for technology, arts, sports, volunteering and more.</p>
+          <div class="card-meta"><strong>25+</strong><span>student communities</span></div>
+          <a class="card-link" href="#clubs">Find a club <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="dashboard-card announcement-card" id="announcements">
+          <div class="card-topline"><span class="card-icon announcement-icon" aria-hidden="true">📢</span><span class="status-pill">Stay updated</span></div>
+          <h3>Announcements</h3>
+          <p>Check important academic notices, deadlines and university updates.</p>
+          <div class="card-meta"><strong>Live</strong><span>notice board</span></div>
+          <a class="card-link" href="https://lms.kluniversity.in/mod/forum/view.php?id=143720"
+             target="_blank" rel="noopener noreferrer">View announcements <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="dashboard-card" id="services">
+          <div class="card-topline"><span class="card-icon service-icon" aria-hidden="true">🏫</span><span class="status-pill">Campus support</span></div>
+          <h3>Campus Services</h3>
+          <p>Quickly find information about the library, transport, support and facilities.</p>
+          <div class="card-meta"><strong>One</strong><span>campus, many services</span></div>
+          <a class="card-link" href="#services">Browse services <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+    </section>
+    <section class="notice-panel" aria-label="Dashboard information">
+      <span class="notice-symbol" aria-hidden="true">i</span>
+      <p><strong>Stay connected.</strong> Check official university channels for the latest dates, schedules and notices.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <span>© 2026 KLU Smart Campus Dashboard</span>
+    <span>Designed for a connected campus experience</span>
+  </footer>
+</body>
+</html>
